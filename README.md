@@ -1,4 +1,4 @@
-# Resume_Parser
+Intelligent Resume Parser
 
 
 🚀 Advanced ATS Resume Analyzer
